@@ -9,4 +9,5 @@ Welcome to the yin-ming.github.io wiki!
 
 * bold *
 
+[[23]]
 
